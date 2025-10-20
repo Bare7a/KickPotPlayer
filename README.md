@@ -53,7 +53,7 @@ The extension supports all major Kick link formats, including:
 
 After opening a Kick link, PotPlayer will display a playback screen similar to this:
 
-**_IMAGE_**
+<img width="1475" height="699" alt="image" src="https://github.com/user-attachments/assets/33f3b44a-39d9-4d4d-b670-6a5994fe96a3" />
 
 **Interface details:**
 
